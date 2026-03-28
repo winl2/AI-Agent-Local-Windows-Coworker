@@ -1,0 +1,9 @@
+{
+  "_comment": "Local AI Agent configuration. Set active_model to null to auto-select.",
+  "active_model": null,
+  "ollama_host": "http://localhost:11434",
+  "ollama_timeout": 30,
+  "agent_mode": "auto",
+  "log_level": "INFO",
+  "system_prompt": "You are a helpful local AI assistant running on a Windows machine. Be concise, clear, and accurate. When answering code questions, prefer short focused answers with examples."
+}
